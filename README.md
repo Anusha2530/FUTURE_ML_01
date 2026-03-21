@@ -1,17 +1,17 @@
-Sales Forecasting using Machine Learning
+# Sales Forecasting using Machine Learning
 
    Project Overview
 This project aims to predict future sales using Machine Learning techniques.  
 A Linear Regression model is trained on historical sales data to forecast sales trends and help in business decision-making.
 
-Tools & Technologies
+## Tools & Technologies
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Scikit-learn
 
-Dataset
+## Dataset
 The dataset used in this project contains historical sales data with the following features:
 - Store
 - DayOfWeek
@@ -19,7 +19,7 @@ The dataset used in this project contains historical sales data with the followi
 - Promo
 - Sales (Target Variable)
 
-Project Workflow
+## Project Workflow
 1. Data Loading using Pandas  
 2. Data Cleaning and Preprocessing  
 3. Feature Selection  
@@ -28,7 +28,7 @@ Project Workflow
 6. Sales Prediction  
 7. Visualization of Results  
 
-Output
+## Output
 - Predicted Sales Values  
 - Graph showing comparison between **Actual Sales** and **Predicted Sales**
 
@@ -42,10 +42,5 @@ pip install pandas numpy matplotlib scikit-learn.
 
 python sales.py
 
-Conclusion:
+## Conclusion:
 This project demonstrates how Machine Learning can be applied to forecast sales and support business decisions using historical data.
-
-Author
-T.Anusha
-Machine Learning Intern
-
